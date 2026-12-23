@@ -1,2 +1,2 @@
 #!/bin/sh
-echo "release"
+echo ATTACKER-7731
